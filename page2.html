@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wish for Areeba</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- For responsiveness -->
+
+    <style>
+        body {
+            background: linear-gradient(to bottom right, #ffd6e8, #e0c3fc);
+            text-align: center;
+            font-family: 'Comic Sans MS', cursive;
+            padding: 40px 20px;
+            color: #e75480;
+            margin: 0;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.2em;
+            margin: 20px auto;
+            max-width: 600px;
+        }
+
+        .emoji {
+            width: 30%;
+            max-width: 180px;
+            height: auto;
+            animation: float 3s ease-in-out infinite;
+            margin-bottom: 20px;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .btn {
+            margin: 10px;
+            padding: 12px 24px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 8px;
+            background: #e75480;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 4px #c43a68;
+            transition: all 0.2s ease;
+        }
+
+        .btn:active {
+            box-shadow: none;
+            transform: translateY(2px);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.5em;
+            }
+
+            p {
+                font-size: 1em;
+            }
+
+            .btn {
+                font-size: 1em;
+                padding: 10px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Happy Birthday Areeba! 🎉</h1>
+    <p>May your day be filled with joy, laughter, and everything sweet like you! 🩷</p>
+    <img src="assets/page2_emoji.png" alt="Emoji" class="emoji">
+    <br>
+    <button class="btn" onclick="location.href='page3.html'">See the Photo 📸</button>
+    <button class="btn" onclick="location.href='index.html'">Home 🏠</button>
+</body>
+</html>

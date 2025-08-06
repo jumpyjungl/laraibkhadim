@@ -1,0 +1,159 @@
+<!-- CUTE ROUND CAKE FOR AREEBA -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cute Cake for Areeba</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Mobile scaling -->
+
+    <style>
+        body {
+            background: #fce4ec;
+            text-align: center;
+            font-family: 'Comic Sans MS', cursive;
+            color: #d6336c;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-top: 20px;
+        }
+
+        .cake-wrapper {
+            margin: 40px auto;
+            position: relative;
+            width: 90%;
+            max-width: 200px;
+            height: 250px;
+        }
+
+        .base {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 80px;
+            background: #ffb6c1;
+            border-radius: 0 0 100px 100px;
+            box-shadow: 0 5px #e75480;
+            animation: appear 0.5s ease forwards;
+        }
+
+        .icing {
+            position: absolute;
+            bottom: 80px;
+            width: 90%;
+            left: 5%;
+            height: 30px;
+            background: #fff0f5;
+            border-radius: 90px / 40px;
+            z-index: 2;
+            animation: appear 1s ease forwards;
+            animation-delay: 0.5s;
+            opacity: 0;
+        }
+
+        .top-layer {
+            position: absolute;
+            bottom: 110px;
+            width: 70%;
+            left: 15%;
+            height: 50px;
+            background: #ff69b4;
+            border-radius: 90px / 30px;
+            animation: appear 1s ease forwards;
+            animation-delay: 1s;
+            opacity: 0;
+        }
+
+        .candle {
+            position: absolute;
+            bottom: 160px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 10px;
+            height: 30px;
+            background: #ffcc00;
+            border-radius: 3px;
+            animation: appear 1s ease forwards;
+            animation-delay: 1.5s;
+            opacity: 0;
+        }
+
+        .flame {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            width: 12px;
+            height: 12px;
+            background: orange;
+            border-radius: 50%;
+            transform: translateX(-50%);
+            animation: flicker 0.3s infinite alternate;
+        }
+
+        @keyframes appear {
+            to { opacity: 1; }
+        }
+
+        @keyframes flicker {
+            0% { transform: translateX(-50%) scale(1); opacity: 0.9; }
+            100% { transform: translateX(-50%) scale(1.2); opacity: 1; }
+        }
+
+        p {
+            font-size: 1.2em;
+            margin: 20px 0;
+        }
+
+        .btn {
+            margin: 10px;
+            padding: 12px 24px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 8px;
+            background: #d6336c;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 4px #b52a59;
+            transition: all 0.2s ease;
+        }
+
+        .btn:active {
+            box-shadow: none;
+            transform: translateY(2px);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.5em;
+            }
+
+            p {
+                font-size: 1em;
+            }
+
+            .btn {
+                font-size: 1em;
+                padding: 10px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Here's a cute cake for you Areeba! 🎂</h1>
+    <div class="cake-wrapper">
+        <div class="base"></div>
+        <div class="icing"></div>
+        <div class="top-layer"></div>
+        <div class="candle">
+            <div class="flame"></div>
+        </div>
+    </div>
+    <p>Have the sweetest day ever, Areeba! 💕</p>
+    <button class="btn" onclick="location.href='index.html'">Back to Start 🎁</button>
+    <button class="btn" onclick="location.href='page3.html'">Back to Photo 📸</button>
+</body>
+</html>

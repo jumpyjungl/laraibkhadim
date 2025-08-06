@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Areeba's Birthday</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive scaling -->
+
+    <style>
+        body {
+            background-color: #e6ccff;
+            text-align: center;
+            font-family: 'Comic Sans MS', cursive;
+            color: #ff69b4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .sticker {
+            width: 30%;
+            max-width: 200px;
+            height: auto;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 12px 24px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 8px;
+            background: #b266ff;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 4px #9933ff;
+            transition: all 0.2s ease;
+        }
+
+        .btn:active {
+            box-shadow: none;
+            transform: translateY(2px);
+        }
+
+        /* Responsive text and layout */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.5em;
+            }
+
+            .btn {
+                font-size: 1em;
+                padding: 10px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>AREEBA, CLICK BELOW!</h1>
+    <img src="assets/page1_sticker.png" alt="Sticker" class="sticker">
+    <br>
+    <button class="btn" onclick="location.href='page2.html'">Go to Wish 🎉</button>
+</body>
+</html>
